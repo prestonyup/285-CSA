@@ -5,11 +5,31 @@ public class limbus3
 {
 
     // Unit Data
-ArrayList <Object> Ally = new ArrayList <Object>(List.of(
-    ArrayList <Integer> Stats = new ArrayList<>();
-    Stats.set(0, 200),
-    Stats.set(1, 0),
-));
+        // Stats (Both Mutable) (Min,Max)
+            // Health (0,200)
+            // Sanity (-45,45)
+        // Skills
+            // Base Power
+            // Coin Power
+            // # of Coins
+
+
+
+
+
+    // Skill Formula
+        // Initialize the existing finalPower
+        // For every coin in the skill:
+            // Generate a number from 1-100
+            // 
+        // Sample Code
+            // int finalPower = basePower
+            // while (int i=0; i<=coinNum; i++)
+                // int Coinflip = (Math.random()*99+1);
+                // if (Coinflip + Sanity >= 51) {
+                    // finalPower += coinPower
+                // }
+
 }
 
 
