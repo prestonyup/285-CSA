@@ -4,27 +4,27 @@ import java.util.*;
 public class limbus3 
 {
 
-    // Unit Data
-        // Stats (Both Mutable) (Min,Max)
-            // Health (0,200)
-            // Sanity (-45,45)
-        // Skills
-            // Base Power
-            // Coin Power
-            // # of Coins
+// Unit Data
+    // Stats (Both Mutable) (Min,Max)
+        // Health (0,200)
+        // Sanity (-45,45)
+    // Skills
+        // Base Power
+        // Coin Power
+        // # of Coins
 
-    // Skill Formula
-        // Initialize the existing finalPower
-        // For every coin in the skill:
-            // Generate a number from 1-100
-            // 
-        // Sample Code
-            // int finalPower = basePower
-            // while (int i=0; i<=coinNum; i++)
-                // int Coinflip = (Math.random()*99+1);
-                // if (Coinflip + Sanity >= 51) {
-                    // finalPower += coinPower
-                // }
+// Skill Formula
+    // Initialize the existing finalPower
+    // For every coin in the skill:
+        // Generate a number from 1-100
+        // 
+    // Sample Code
+        // int finalPower = basePower
+        // while (int i=0; i<=coinNum; i++)
+            // int Coinflip = (Math.random()*99+1);
+            // if (Coinflip + Sanity >= 51) {
+                // finalPower += coinPower
+            // }
 
 
 //[---------------------------------------------------------------------------------]//
@@ -48,7 +48,7 @@ public class limbus3
     6, 3, 3 // Final Power = 15
     ));
 
-    ArrayList<ArrayList> Unit1 = new ArrayList<>(List.of(
+    ArrayList<ArrayList> Brawler = new ArrayList<>(List.of(
         unitStats1,
         skillOne1,
         skillTwo1,
@@ -58,27 +58,53 @@ public class limbus3
 
     // Unit Two
     ArrayList<Integer> unitStats2 = new ArrayList<>(List.of(
-        200, 0
+        235, 0
     ));
 
     ArrayList<Integer> skillOne2 = new ArrayList<>(List.of(
-    3, 4, 2 // Final Power = 11
+    6, 4, 1 // Final Power = 10
     ));
 
     ArrayList<Integer> skillTwo2 = new ArrayList<>(List.of(
-    6, 7, 1 // Final Power = 13
+    7, 3, 2 // Final Power = 13
     ));
 
     ArrayList<Integer> skillThree2 = new ArrayList<>(List.of(
-    6, 3, 3 // Final Power = 15
+    0, 4, 4 // Final Power = 16
     ));
 
-    ArrayList<ArrayList> Unit2 = new ArrayList<>(List.of(
+    ArrayList<ArrayList> Swordsman = new ArrayList<>(List.of(
         unitStats2,
         skillOne2,
         skillTwo2,
         skillThree2
     ));
+
+
+    // Unit Lib
+    ArrayList<ArrayList> unitLib = new ArrayList<>(List.of(
+        Brawler,
+        Swordsman
+    ));
+
+
+//[---------------------------------------------------------------------------------]//
+
+// Character Selection
+
+    for (unit : unitLib) {
+        system.out.println("")
+    }
+
+
+
+
+
+
+
+
+
+
 
 
 
