@@ -86,45 +86,47 @@ public class limbus3
         Brawler,
         Swordsman
     ));
+    
 
 
 //[---------------------------------------------------------------------------------]//
 
 // Character Selection
+public static String characterSelect() {
 
     for (unit : unitLib) {
-        system.out.println("")
+        system.out.println(unit)
     }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
